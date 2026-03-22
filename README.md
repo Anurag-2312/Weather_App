@@ -24,7 +24,7 @@ A responsive weather app built with React, Vite, and Material UI that lets users
 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Anurag-2312/Weather_App.git
 cd Weather_App
 ```
 
